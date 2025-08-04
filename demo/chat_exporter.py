@@ -420,7 +420,7 @@ class ChatExporter:
             f.write(f"消息数量: {len(messages)}\n")
             f.write("=" * 50 + "\n\n")
             
-            # 写入消息记录
+            # 写入消息记录 
             for msg in messages:
                 try:
                     # 获取消息时间
